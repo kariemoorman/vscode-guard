@@ -1,6 +1,6 @@
 #!/bin/bash
 # /usr/local/bin/vscode_blocklist.sh
-# Automatically remove blacklisted VS Code and VSCodium extensions
+# Automatically remove blocklisted VS Code and VSCodium extensions
 
 # ======= Configuration =======
 
@@ -36,7 +36,7 @@ for EXT_DIR in "${EXT_DIRS[@]}"; do
     [ -d "$EXT_DIR" ] || continue
     EXT_JSON="$EXT_DIR/extensions.json"
 
-    for ext in "${BLACKLIST[@]}"; do
+    for ext in "${BLOCKLIST[@]}"; do
         # Remove from extensions.json by identifier.id
         if [ -f "$EXT_JSON" ] && command -v jq >/dev/null 2>&1; then
             TMP_JSON=$(mktemp)
