@@ -14,7 +14,7 @@ Detect, block, remove, & lock unwanted VS Code/ VSCodium extensions.
 
 **Automation:** LaunchDaemons (`com.local.vscodeblocker.plist` and `*.watch.plist`) run the scripts automatically, keeping the blocklist enforced in real-time.
 
-**Maintenance:** Users/Admins can update the blocklist manually or programmatically. Scripts automatically apply changes on the next run.
+**Maintenance:** Users can update the blocklist manually or programmatically. Scripts automatically apply changes on the next run.
 
 ---
 
