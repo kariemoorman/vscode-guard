@@ -32,7 +32,7 @@ Specify Configuration Variables:
 # /etc/vscode_block.conf
 # Configuration for VS Code/VSCodium extension blocker
 ADMIN_EMAIL="itadmin@yourcompany.com"
-BLACKLIST=("ms-python.python" "vscodevim.vim" "redhat.java" "redhat.vscode-kaoto")
+BLOCKLIST=("ms-python.python" "vscodevim.vim" "redhat.java" "redhat.vscode-kaoto")
 LOG_FILE="/var/log/vscode_extension_blocker.log"
 USER_NAME=$(stat -f "%Su" /dev/console)
 BLOCK_SCRIPT="/usr/local/bin/vscode_blocklist.sh"
@@ -40,12 +40,12 @@ BLOCK_SCRIPT="/usr/local/bin/vscode_blocklist.sh"
 
 - Replace an Entire Line:
   ```bash
-  sudo sed -i '' 's/^BLACKLIST=.*/BLACKLIST=("ms-python.python" "vscodevim.vim" "redhat.java" "redhat.vscode-kaoto" "some.new.extension")/' /etc/vscode_block.conf
+  sudo sed -i '' 's/^BLOCKLIST=.*/BLOCKLIST=("ms-python.python" "vscodevim.vim" "redhat.java" "redhat.vscode-kaoto" "some.new.extension")/' /etc/vscode_block.conf
   ```
 
 - Append to an Existing List:
   ```bash
-  sudo sed -i '' '/^BLACKLIST=/ s/)/ "<some.new.extension>")/' /etc/vscode_block.conf
+  sudo sed -i '' '/^BLOCKLIST=/ s/)/ "<some.new.extension>")/' /etc/vscode_block.conf
   ```
 
 Move Bash Scripts to `/usr/local/bin`, & Make Them Executable:
