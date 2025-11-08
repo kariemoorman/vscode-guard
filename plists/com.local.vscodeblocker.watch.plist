@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+   "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>com.local.vscodeblocker.watch</string>
+
+    <key>ProgramArguments</key>
+    <array>
+      <string>/usr/local/bin/watch_vscode_extensions.sh</string>
+    </array>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/var/log/vscode_extension_blocker.log</string>
+    <key>StandardErrorPath</key>
+    <string>/var/log/vscode_extension_blocker.log</string>
+  </dict>
+</plist>
