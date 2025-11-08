@@ -10,7 +10,7 @@ Detect, block, remove, & lock unwanted VS Code/ VSCodium extensions.
 
 **Detection:** Scans the user’s VS Code and VSCodium extension directories (`~/.vscode/extensions` and `~/.vscode-oss/extensions`) for installed extensions, on an hourly basis and at time of extension installation.
 
-**Blocking & Removal:** Removes blocklisted extensions from `extensions.json` using `jq`. Sets folder permissions to `000` to prevent usage.
+**Blocking & Removal:** Removes blocklisted extensions from `extensions.json` using `jq`. Sets extension directory permissions to `000` to prevent usage.
 
 **Automation:** LaunchDaemons (`com.local.vscodeblocker.plist` and `*.watch.plist`) run the scripts automatically, keeping the blocklist enforced in real-time.
 
